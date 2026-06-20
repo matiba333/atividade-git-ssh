@@ -3,3 +3,4 @@ Moro em Londrina
 Estudo na unifil
 fazendo uma atividade legal agora sobre git
 esta linha foi adicionada diretamente pelo github em uma branch separada
+Linha adicionada na branch alteracao-local
